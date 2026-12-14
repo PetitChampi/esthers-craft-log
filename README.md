@@ -9,5 +9,6 @@ It was made to look somewhat similar to an Instagram profile page, with none of 
 
 Run `npm i` to install the dependencies.
 
+Run `npm run generate-thumbnails` to generate thumbnails from the images in `public/img`. Rerun it whenever you add or update images.
+
 Run `npm run dev` to start the development server.
-  

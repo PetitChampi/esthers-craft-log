@@ -143,6 +143,13 @@ const craftItemData: Omit<CraftItem, "id">[] = [
     description: `This is my rendition of the very popular <a href="https://www.petiteknit.com/en/products/sophie-scarf" target="_blank">Sophie Scarf by Petite Knit</a>. The yellow colour was picked to look like a croissant when folded. The mauve one I knitted to wear at a friend's party; the dress code was pink and pastel colours, and I didn't really have any pink or mauve in my wardrobe.`,
     dateFinished: "2026-09",
   },
+  {
+    title: "Autumn Harvest pillowcase",
+    category: "knitting",
+    images: [`${imgUrlBase}autumn-squirrels-cushion-1.jpg`, `${imgUrlBase}autumn-squirrels-cushion-2.jpg`],
+    description: `This is my rendition of Yarnspiration's <a href="https://www.yarnspirations.com/products/patons-autumn-harvest-knit-pillow?variant=45490950799675" target="_blank">Autumn Harvest pillowcase</a>. I picked slightly different colours as I already had lots of yarn still lying around from the patchwork blanket. I started it in about mid-2025 I think, so it took me a good while to finish! I first started it for myself to spruce up my sofa, but ended up thinking it would make a great housewarming and Christmas present for my mum who got a new flat to retire in.`,
+    dateFinished: "2026-12",
+  },
 ];
 
 export const craftItems: CraftItem[] = craftItemData
